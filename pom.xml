@@ -9,9 +9,9 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.oenastech</groupId>
-    <artifactId>cartshop</artifactId>
+    <artifactId>cartshop_master</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>cartshop</name>
+    <name>cartshopmaster</name>
     <description>cartshop</description>
     <properties>
         <java.version>17</java.version>
@@ -67,6 +67,12 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
         </dependency>
+        <dependency>
+        <groupId>org.thymeleaf.extras</groupId>
+        <artifactId>thymeleaf-extras-springsecurity6</artifactId>
+        <version>3.1.2.RELEASE</version>
+    </dependency>
+
     </dependencies>
 
     <build>
